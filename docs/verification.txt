@@ -1,0 +1,13 @@
+Submission checks - 18 November 2026
+Jayant Parashar | Roll no. 2301730250
+
+6 application tests passed.
+Docker container, image layers, Compose and local registry push verified.
+Container-layer data loss, named volume and bind mount verified.
+Container-name and container-IP communication verified.
+Minikube 1.39.0: manifests applied and two application replicas ready.
+kind: scaling to four and back, rolling update and rollback verified.
+Jenkins SCM-triggered build 2 delivered its image to kind successfully.
+
+15 real screenshots; 9 question-wise PDF reports.
+The screenshot and command-output dates record actual runs.
