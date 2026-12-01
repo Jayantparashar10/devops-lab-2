@@ -56,5 +56,3 @@ a registry push. The agent needs kind, Docker and a kubeconfig for that cluster.
 [Submission map](docs/submission-checklist.md)
 
 [Question-wise PDF reports](reports/README.md) | [Run screenshots](docs/screenshots/README.md) | [Command output](docs/commands/)
-
-![Lab 2 run](docs/screenshots/q5-minikube-deployment.jpg)
